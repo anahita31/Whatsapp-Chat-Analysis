@@ -351,9 +351,7 @@ The live application allows users to upload a WhatsApp `.txt` file and explore t
 
 ## 🔗 GitHub Repository
 
-**Repository:**
-
-https://github.com/anahita31/Whatsapp-Chat-Analysis
+👉 **[Whatsapp-Chat-Analysis](https://github.com/anahita31/Whatsapp-Chat-Analysis)**
 
 ---
 
